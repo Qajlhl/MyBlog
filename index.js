@@ -1,1 +1,3 @@
-console.log('git testtst')
+function myFunc() {
+  return 1;
+}
